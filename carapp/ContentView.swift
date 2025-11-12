@@ -23,7 +23,7 @@ struct ContentView: View {
                     .resizable()
                     .scaledToFit()
                 HStack{
-                    Text("Model :")
+                    Text("Model name :")
                     Text(currentCar.model)
                 }
                 HStack{
